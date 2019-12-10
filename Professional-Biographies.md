@@ -50,7 +50,7 @@
 
 # Vince Augustine
 
-## Contact Informmation
+## Contact Information
 augustvm@mail.uc.edu
 724-996-0946
 
