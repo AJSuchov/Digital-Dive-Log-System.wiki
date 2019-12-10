@@ -1,6 +1,6 @@
 ## Project Abstract
 
-###**Aaron Suchovsky**
+### **Aaron Suchovsky**
 **Vince Augustine**
 
 **Advisor: Dr. Wen Ben Jone**
