@@ -51,7 +51,7 @@
 # Vince Augustine
 
 ## Contact Informmation
-augustvm@mai.uc.edu
+augustvm@mail.uc.edu
 724-996-0946
 
 ## Co-op Experience
