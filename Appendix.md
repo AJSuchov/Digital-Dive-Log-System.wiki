@@ -48,3 +48,4 @@ https://github.com/AJSuchov/CS-Senior-Design/blob/master/Time%20Sheet%20for%20ho
 https://github.com/AJSuchov/CS-Senior-Design
 
 Please note that this is where we have previously stored all information and will continue to do so, though this is unorganized.
+UI and DB diagrams for the flow of how each app instance will communicate are also here stored under flow charts.
