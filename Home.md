@@ -1,4 +1,4 @@
-## Project Abstract
+# Digital Dive Log System
 
 ### **Aaron Suchovsky &** **Vince Augustine**
 
