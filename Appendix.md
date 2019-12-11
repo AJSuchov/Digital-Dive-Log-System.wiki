@@ -44,6 +44,8 @@ This is an article about the best free server hosting. We are deciding which wou
 ## Timesheet
 https://github.com/AJSuchov/CS-Senior-Design/blob/master/Time%20Sheet%20for%20hours
 
+All coding will be done over the holiday break due to having the most available time to work on this project. Refer to Project Tasks and Timeline page for more detail on the timeline of this project.
+
 ## Link to Original Repository
 https://github.com/AJSuchov/CS-Senior-Design
 
