@@ -40,3 +40,11 @@ Because our project is very specific, we will need to make custom UI's. This vid
 https://www.hostingadvice.com/how-to/best-free-database-hosting/
 
 This is an article about the best free server hosting. We are deciding which would be best for our app, because each could be easier or harder (with the raspberry pi). In our case, a free server host is not very customizable, which will require a raspberry pi. 
+
+## Timesheet
+https://github.com/AJSuchov/CS-Senior-Design/blob/master/Time%20Sheet%20for%20hours
+
+## Link to Original Repository
+https://github.com/AJSuchov/CS-Senior-Design
+
+Please note that this is where we have previously stored all information and will continue to do so, though this is unorganized.
