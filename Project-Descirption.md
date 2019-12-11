@@ -1,9 +1,4 @@
-# Digital Dive Log Signature System
-## Vince Augstine & Aaron Suchovsky
-### Advisor: Dr. Jone
-
-
-**Project Description**
+# **Project Description**
 
 _Project Background:_ Scuba Divers, once done with their dives, will record their dives in log books. The Divers then take the log book and get the dives that were conducted signed off by a Dive Master or a Dive Store at the location to verify that the dives had been conducted. Aaron is a certified diver and this past summer ran across a Dive Master that said he wished there was an easier way to sign for peoples dive logs. He said it would be great if people could just go and scan something that will give them a signature. This project aims to do just that and digitalize that process for both the log book and getting a signature for the log book.
 
