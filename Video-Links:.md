@@ -2,7 +2,7 @@
 
 ### Click the image below to be redirected to our Final Expo Demo
 
-[![Final Expo Demo](https://img.youtube.com/vi/youtu.be/SZOIPNwSxO0/maxresdefault.jpg)](https://youtu.be/SZOIPNwSxO0)
+[![Final Expo Demo](https://img.youtube.com/vi/SZOIPNwSxO0/maxresdefault.jpg)](https://youtu.be/SZOIPNwSxO0)
 
 
 
